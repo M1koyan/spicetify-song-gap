@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Auto song gap",
+    "description": "Extension to add gap of x seconds between songs. (e.g. for recording cassettes)",
+    "preview": "screenshot.png",
+    "main": "autopausetime.js",
+    "readme": "README.md"
+  }
+]
